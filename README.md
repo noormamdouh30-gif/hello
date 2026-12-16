@@ -1,6 +1,4 @@
-# hello
-Norhan Mamdooh | Social Media Content Creator portfolio 
-<!DOCTYPE html>
+
 <html lang="en"><head><meta charset="utf-8">
 <title>Norhan Mamdooh | Social Media Content Creator</title>
 <meta name="claude:search" content="Portfolio of Norhan Mamdooh, an Assiut-raised social media content creator specialising in healthcare and clinic content. Browse featured Instagram reels, experience, skills and contact links. Minimal, warm, professional personal website.">
